@@ -10,7 +10,7 @@
 
 **Il gestionale web in cloud per le aziende che mandano operatori a lavorare presso strutture: segue il lavoro dal preventivo alla chiusura del mese.** Preventivo e contratto firmati online, turni, timbrature dal telefono, con il QR o dal tablet, validazione delle presenze, riepilogo delle ore per il consulente, fatture e margini. Si apre dal browser, da computer, tablet e telefono, e sul telefono si installa come un'app.
 
-[Tastiere Digitali](https://tastieredigitali.tech/) · [Scrivici per una demo](mailto:info@tastieredigitali.it?subject=TD%20Quadra) · Web, in cloud · Telefono, tablet e computer
+[**Pagina del programma**](https://tastieredigitali.tech/software/gestionale-turni-del-personale/) · [Scrivici per una demo](mailto:info@tastieredigitali.it?subject=TD%20Quadra) · Web, in cloud · Telefono, tablet e computer
 
 > Questa è la pagina di presentazione di TD Quadra: ci sono la descrizione e le schermate. Il programma non si scarica. Lo installiamo noi, sul nostro server o sul tuo, con il logo e i dati della tua azienda.
 
@@ -131,12 +131,12 @@ Chat fra le persone dell'azienda, ognuna con il suo nome, e più chat aperte ins
 
 TD Quadra non si scarica: lo installiamo noi e lo teniamo aggiornato. Può stare sul nostro server oppure sul tuo, con il tuo indirizzo, il tuo logo e i dati della tua azienda. Ogni giorno il database viene copiato in automatico.
 
-Per una demo o un preventivo scrivici a **[info@tastieredigitali.it](mailto:info@tastieredigitali.it?subject=TD%20Quadra)**.
+Tutto su TD Quadra nella [pagina del programma](https://tastieredigitali.tech/software/gestionale-turni-del-personale/). Per una demo o un preventivo scrivici a **[info@tastieredigitali.it](mailto:info@tastieredigitali.it?subject=TD%20Quadra)**.
 
 Le schermate vengono dalla demo: aziende, persone e numeri sono inventati.
 
 <div align="center">
 
-<sub>Un prodotto di <a href="https://tastieredigitali.it/">Tastiere Digitali</a> · <a href="https://tastieredigitali.tech/">tastieredigitali.tech</a></sub>
+<sub>Un prodotto di <a href="https://tastieredigitali.it/">Tastiere Digitali</a> · <a href="https://tastieredigitali.tech/software/gestionale-turni-del-personale/">TD Quadra su tastieredigitali.tech</a></sub>
 
 </div>
